@@ -1,4 +1,9 @@
 # 08/23/2018
+# Name: Sri Venkat Sumanth Sanakkayala
+
+# Class ID: 44
+
+# Batch:10-1
 
 ## Today's ICP class:
 ### softwares installed:
@@ -24,7 +29,5 @@
 
 
 ***
-Name: Sri Venkat Sumanth Sanakkayala
 
-Class ID: 44
 
