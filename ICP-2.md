@@ -2,6 +2,15 @@
 
 # ICP-2
 
+## Team Members:
+
+1. Sanakkayala Sri Venakt Sumanth
+      * batch: **10-1**
+      * class_id: **44**
+2. Nikhil Shravan Krishna Sanka
+      * batch: **10-1**
+      * class_id: **45**
+
 ## Objective:
 
 ### Creating an application that shows the weather information using bootstrap. 
@@ -32,13 +41,22 @@ We are getting the weather information for the next five hours.
 
 ## Code Explanation
 
-### Bootstrap Linking
+### Bootstrap Linking:
 We will use the following lines of code to link the HTML program to Bootstrap.Bootstrap is used for web designing. It consists of HTML and CSS based templates for web design.
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Bootstrap.png)
 
-### API Code
+### API Code:
 The API which is provided from Wunderground is in the JSON format.The input we have proved is stored in the form of two variables namely "city, state". They are used for retrieving the data from the API. Al the data is stored in an array.
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Code%20for%20API.png)
 
-### Jumbotron and Container
+### Jumbotron and Container:
 Jumbotron is a bootstrap template which is used for highlighting the text and give it an importance. Container is another bootstrap template which is used to group text![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Jumbo%20and%20Container.png)
+The data stored in the array created earlier is used for displaying the weather conditions for the next five hours by using a loop.
+
+## Conclusion:
+By this ICP we are going to learn:
+* using Bootstrap for webpage designing.
+* using Angular JS to extract information from API
+* using the ng commands to execute loops
+ 
+My partners Wiki page:
