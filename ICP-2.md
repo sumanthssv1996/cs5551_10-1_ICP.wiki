@@ -59,4 +59,4 @@ By this ICP we are going to learn:
 * using Angular JS to extract information from API
 * using the ng commands to execute loops
  
-My partners Wiki page:
+My partners Wiki page:https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/wiki/ICP-2
