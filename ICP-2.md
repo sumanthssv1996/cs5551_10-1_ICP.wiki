@@ -23,5 +23,22 @@
 
 We are going to provide two inputs:
 * City
-* State
+* State(Two letter State Code)
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Input2.png)
+
+## OUTPUT
+We are getting the weather information for the next five hours.
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Output2.png)
+
+## Code Explanation
+
+### Bootstrap Linking
+We will use the following lines of code to link the HTML program to Bootstrap.Bootstrap is used for web designing. It consists of HTML and CSS based templates for web design.
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Bootstrap.png)
+
+### API Code
+The API which is provided from Wunderground is in the JSON format.The input we have proved is stored in the form of two variables namely "city, state". They are used for retrieving the data from the API. Al the data is stored in an array.
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Code%20for%20API.png)
+
+### Jumbotron and Container
+Jumbotron is a bootstrap template which is used for highlighting the text and give it an importance. Container is another bootstrap template which is used to group text![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/Jumbo%20and%20Container.png)
