@@ -56,3 +56,4 @@ In this ICP we have learned to create a Mashup application. We learned to create
 
 [Youtube video](https://youtu.be/jP_Kea2bc-I)
 
+[My partners wiki page](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/wiki/ICP-3/)
