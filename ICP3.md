@@ -31,7 +31,7 @@ In this we have used Bootstrap, HTML, CSS, AngularJS. We are now creating a web 
 We are creating a web page with one entry field i.e. the food item we are searching for.
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/IC3INPUT.png)
 
-We are typing the name of the food item we want the details for in this case a pizza.
+We are typing the name of the food item we want the details for in this case a pasta.
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/Photos/IC3INPUT1.png)
 
 ### OUTPUT:
