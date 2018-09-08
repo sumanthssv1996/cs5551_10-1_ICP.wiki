@@ -53,3 +53,6 @@ We are getting the output i.e. the calories and serving weight in gm and also th
 
 ## Conclusion:
 In this ICP we have learned to create a Mashup application. We learned to create single page application which gives us the calories and serving weight of the food item we have searched and it also gives the audio of the searched word using Watson text to speech API.
+
+[Youtube video](https://youtu.be/jP_Kea2bc-I)
+
