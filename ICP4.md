@@ -78,4 +78,6 @@ Android apps have a **main activity** not a main method, By this we are specifyi
 
 [Youtube video](https://youtu.be/AYSqH-ujRSM)
 
+[Link to code](https://github.com/sumanthssv1996/cs5551_10-1_ICP/tree/master/Code)
+
 [My partners wiki page](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/wiki/ICP-4/)
