@@ -1,5 +1,13 @@
 # 09-13-2018
 
+# Team:
+1. Sanakkayala Sri Venkat Sumanth
+   Class Id:44
+   Team:10-1
+2. Sanka Nikhil Shravan Krishna 
+   Class Id:45
+   Team:10-1
+
 ## Objective:
 Creating an android application with login page and translating text from English language to selected language.
 
@@ -67,3 +75,7 @@ These layouts are used in designing the views in an android app.
 * **Explicit Intent** : When we know which application can handle our request, we mention it in the intent.
 
 Android apps have a **main activity** not a main method, By this we are specifying which component should be launched first.
+
+[Youtube video](https://youtu.be/AYSqH-ujRSM)
+
+[My partners wiki page](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/wiki/ICP-4/)
