@@ -65,4 +65,14 @@ In this we are writing code for asking user permissions, getting the location In
 2. Getting location and marker to it.
 ![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/ICP5/ICP5MAPLOC.png)
 
-3. 
+3. Making sure map is ready with required permissions.
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/ICP5/ICP5MAPready.png)
+
+4. Check if all the permissions have been granted.
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/ICP5/ICP5MAPreqPer.png)
+
+## Conclusion:
+We are learning to create an android application which can take photos and also display users location information such as latitude and longitude using Google Maps API.
+
+[Link to Code](https://github.com/sumanthssv1996/cs5551_10-1_ICP/tree/master/ICP5/mapcamera)
+
