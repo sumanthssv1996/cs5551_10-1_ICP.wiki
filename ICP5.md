@@ -1,0 +1,29 @@
+# 09/20/2018
+
+# Team Members:
+
+1. Sri Venkat Sumanth Sanakkayala
+   Class Id: 44
+   Team: 10-1
+2. Nikhil Shravan Krishna Sanka
+   Class Id: 45
+   Team: 10-1
+
+## Objective:
+Designing an Android app for showing the location of the user including his latitude and longitude and also take pictures and display them back.
+
+## Approach:
+In this we are using android studio software for designing the pages and inserting the maps. With the help of Google Maps API we will create a API key for ourselves from which we can extract the information about the user location.
+1. Create a new project in Android studio.
+2. Develop the code for home page, camera page, Maps page.
+3. While developing make sure that the app requests the user for the required permissions.
+4. Generate the API key for google maps platform.
+5. Using the key retrieve the information about user location.
+6. Display the latitude and longitude info of the user along the marker.
+
+## Working Screen Shots:
+This is the layout of the home page:
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/ICP5/ICP5homepage.jpeg)
+
+When we click on the camera button the following page is shown:
+![](https://github.com/sumanthssv1996/cs5551_10-1_ICP/blob/master/ICP5/ICP5camapp.jpeg)
