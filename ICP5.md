@@ -76,3 +76,6 @@ We are learning to create an android application which can take photos and also 
 
 [Link to Code](https://github.com/sumanthssv1996/cs5551_10-1_ICP/tree/master/ICP5/mapcamera)
 
+[Youtube video](https://youtu.be/BIq_PJ_BGjI)
+
+[My partners wiki page](https://github.com/Nikhilkrishnas/cs5551_10-1_ICP/wiki/ICP-5/)
